@@ -1,0 +1,17 @@
+    <div class="stage wall" id="studio">
+      <canvas id="big" class="fill" role="img" aria-label="Your blanket as a wall of cross-stitches. Move across it to ripple the stitches; click to send a wave."></canvas>
+      <p class="hint" id="hint" aria-live="polite">Move across the wall. Click to send a ripple through the stitches.</p>
+      <div class="dock">
+        <input type="text" data-sentence maxlength="36" aria-label="Your sentence" placeholder="Your sentence" autocomplete="off" spellcheck="false">
+        <div class="chips" role="radiogroup" aria-label="Add-on">
+          <button type="button" role="radio" data-addon="border">Stitched border</button>
+          <button type="button" role="radio" data-addon="heart">Heart patch</button>
+          <button type="button" role="radio" data-addon="tag">Name tag</button>
+        </div>
+        <div class="chips" role="radiogroup" aria-label="Size, which changes how many stitches fit the wall">
+          <button type="button" role="radio" data-size="s">S</button>
+          <button type="button" role="radio" data-size="m">M</button>
+          <button type="button" role="radio" data-size="l">L</button>
+        </div>
+      </div>
+    </div>

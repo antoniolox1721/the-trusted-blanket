@@ -1,0 +1,21 @@
+/* Option 4 · Doodle: butter paper, thick ink outlines like the logo, a hand-drawn wobble that redraws a few times a second */
+:root{--bg:#FBF1C9;--ink:#17302E;--line:#17302E;--cream:#FBF1C9;--on-dark:#F6E7B8;--teal:#1F7A72;--teal-d:#17302E;--f-body:"Jersey 15","Pixelify Sans",monospace;--body-size:25px;--lh:1.3;--stage-bg:#F2E2A6;--radius:22px;--stitch:#B98F3F;--stitch-edge:rgba(23,48,46,.65)}
+.o4 .top{border-bottom:4px solid var(--ink)}
+.o4 .circle,.o4 .btn,.o4 .round,.o4 .chips button,.o4 .menu{border:4px solid var(--ink);animation:boil 1s steps(1) infinite}
+.o4 .btn{border-color:var(--ink)}
+.o4 .circle{font-size:clamp(20px,1.7vw,28px);line-height:1.25}
+.o4 .c1{border-color:var(--ink)}
+.o4 .photo{border:4px solid var(--ink);border-radius:255px 18px 225px 18px/18px 225px 18px 255px;background:var(--ink)}
+.o4 .photo img{border-radius:inherit}
+.o4 .slide.photo{border-radius:18px 225px 18px 255px/225px 18px 255px 18px}
+.o4 .thumb canvas{border:4px solid var(--ink);border-radius:6px 14px 8px 12px;box-shadow:none}
+input[type=text]{border-width:4px}
+.o4 .yours .chips button[aria-checked="true"]{background:var(--ink);color:var(--bg)}
+.o4 .foot{border-top:4px solid var(--bg)}
+@keyframes boil{0%{filter:url(#w1)}34%{filter:url(#w2)}67%{filter:url(#w3)}}
+.o4 .chips button[aria-checked="true"],.o4 .btn{filter:url(#w1)}
+.roll #big{cursor:grab;touch-action:pan-y}
+.roll #big:active{cursor:grabbing}
+.roll .hint{background:var(--ink);color:var(--bg)}
+.roll .tools{background:var(--ink)}
+@media (prefers-reduced-motion:reduce){.o4 .circle,.o4 .btn,.o4 .round,.o4 .chips button,.o4 .menu{animation:none;filter:url(#w1)}}

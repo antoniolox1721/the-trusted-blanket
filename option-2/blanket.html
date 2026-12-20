@@ -1,0 +1,24 @@
+    <div class="stage loom" id="studio">
+      <canvas id="big" class="fill" role="img" tabindex="0" aria-label="A blanket you can embroider. Drag to lay cross-stitches, or use the keyboard: arrow keys move the needle, Space stitches."></canvas>
+      <div class="tools" role="toolbar" aria-label="Embroidery tools">
+        <div class="swatches" role="radiogroup" aria-label="Thread colour">
+          <button type="button" class="sw" role="radio" data-thread="#EFE2BC" style="--c:#EFE2BC" aria-label="Cream thread"></button>
+          <button type="button" class="sw" role="radio" data-thread="#D9A441" style="--c:#D9A441" aria-label="Gold thread"></button>
+          <button type="button" class="sw" role="radio" data-thread="#D9766B" style="--c:#D9766B" aria-label="Coral thread"></button>
+          <button type="button" class="sw" role="radio" data-thread="#8FC3D6" style="--c:#8FC3D6" aria-label="Sky thread"></button>
+          <button type="button" class="sw" role="radio" data-thread="#101716" style="--c:#101716" aria-label="Black thread"></button>
+        </div>
+        <button type="button" class="t" id="undo">Undo</button>
+        <button type="button" class="t" id="clear">Clear</button>
+        <button type="button" class="t coarse" id="draw" aria-pressed="false">Stitch</button>
+      </div>
+      <p class="hint" id="hint" aria-live="polite">Drag across the cloth to lay cross-stitches.</p>
+      <div class="dock">
+        <input type="text" data-sentence maxlength="36" aria-label="Your sentence" placeholder="Your sentence" autocomplete="off" spellcheck="false">
+        <div class="chips" role="radiogroup" aria-label="Add-on">
+          <button type="button" role="radio" data-addon="border">Stitched border</button>
+          <button type="button" role="radio" data-addon="heart">Heart patch</button>
+          <button type="button" role="radio" data-addon="tag">Name tag</button>
+        </div>
+      </div>
+    </div>

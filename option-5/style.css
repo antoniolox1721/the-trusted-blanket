@@ -1,0 +1,14 @@
+/* Option 5 · Stitch Wall: deep teal night, cream stitch type; the big blanket is a field of real cross-stitches that ripple */
+:root{--bg:#0E2726;--ink:#EADFC2;--line:#EADFC2;--cream:#0E2726;--on-dark:#F3E6C6;--teal:#236962;--teal-d:#F0D79A;--stitch:#F0D79A;--stitch-edge:rgba(0,0,0,.45);--f-body:"Pixelify Sans","Courier New",monospace;--body-size:19px;--stage-bg:#0A1D1C}
+.o5 ::selection{background:#F0D79A;color:#0E2726}
+.o5 :focus-visible{outline-color:#F0D79A}
+.o5 .photo{background:#07191a}
+.o5 .c2{color:#0E2726}
+.o5 .foot{background:#16403D}
+.o5 .thumb canvas{box-shadow:0 18px 40px -22px #000}
+.o5 .top{background:var(--bg)}
+.o5 .hint{background:rgba(240,215,154,.14);color:#F3E6C6}
+.o5 .dock .chips+.chips button{padding:0 14px}
+@media (hover:hover) and (pointer:fine){.o5 .btn:hover{background:#fff}}
+.wall #big{cursor:crosshair;touch-action:pan-y}
+@media (max-width:860px){.o5 .dock .chips+.chips{display:none}}

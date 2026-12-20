@@ -1,0 +1,71 @@
+/* Option 6 · Needle & Thread: linen page; a needle sews every heading, a running stitch follows your scroll, text breathes like pencil, the blanket is yours to sew */
+:root{--bg:#F6F0E1;--ink:#17302E;--cream:#F6F0E1;--on-dark:#F1E4C2;--teal:#205E5B;--teal-d:#1F4A48;--stitch:#BD9A55;--thread:#B8924A;--f-body:"Jersey 15","Pixelify Sans",monospace;--body-size:25px;--lh:1.3;--stage-bg:#1F6560}
+body.o6{background-image:repeating-linear-gradient(0deg,rgba(23,48,46,.035) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(23,48,46,.03) 0 1px,transparent 1px 4px)}
+.o6 .top{background:rgba(246,240,225,.94)}
+.o6 .circle{font-size:clamp(20px,1.7vw,28px);line-height:1.25}
+.thread{position:absolute;left:0;top:0;z-index:30;pointer-events:none;overflow:visible}
+.t-body{stroke:var(--thread);stroke-width:3.2;stroke-linecap:round}
+.t-shadow{stroke:rgba(0,0,0,.28);stroke-width:3.6;stroke-linecap:round;transform:translate(1.2px,1.6px)}
+.t-hi{stroke:rgba(255,255,255,.5);stroke-width:.9;stroke-linecap:round;transform:translate(-.5px,-.7px)}
+.tail{stroke:var(--thread);stroke-width:2;stroke-linecap:round}
+.knot{fill:var(--thread);stroke:rgba(0,0,0,.3);stroke-width:1.2;opacity:0;transition:opacity .4s var(--ease)}
+.stitch{position:relative;pointer-events:none;z-index:1}
+/* text that moves a little, like it was drawn by hand: three displacement seeds swapped once a second */
+.o6 .hero-copy p,.o6 .circle,.o6 .reason-right p,.o6 .make-head p,.o6 .btn,.o6 .chips button,.o6 .top nav a,.o6 .field label,.o6 .field .label,.o6 .mail,.o6 .by{animation:boil 1s steps(1) infinite}
+/* big stitched headings get a slow, low-frequency drift so their blocky letters bend instead of tearing */
+.o6 .make h2,.o6 .yours h2,.o6 .foot h2{animation:boil-l 1s steps(1) infinite}
+@keyframes boil-l{0%{filter:url(#l1)}34%{filter:url(#l2)}67%{filter:url(#l3)}}
+@keyframes boil{0%{filter:url(#w1)}34%{filter:url(#w2)}67%{filter:url(#w3)}}
+.hero-photo{position:relative}
+.hero-photo::after{content:"";position:absolute;inset:14px;border:3px dashed #EFE2BC;border-radius:6px;pointer-events:none;animation:sew 1.6s .5s var(--ease) both}
+@keyframes sew{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+#big{cursor:none;touch-action:pan-y}
+.cloth[data-draw="on"] #big{touch-action:none}
+#big:focus-visible{outline-offset:-6px;outline-color:#EFE2BC}
+@media (pointer:coarse){#big{cursor:auto}}
+.t.coarse{display:none}
+@media (pointer:coarse){.t.coarse{display:inline-block}}
+@media (prefers-reduced-motion:reduce){.o6 .hero-copy p,.o6 .circle,.o6 .reason-right p,.o6 .make-head p,.o6 .btn,.o6 .chips button,.o6 .top nav a,.o6 .field label,.o6 .field .label,.o6 .mail,.o6 .by{animation:none;filter:url(#w1)}.o6 .make h2,.o6 .yours h2,.o6 .foot h2{animation:none;filter:url(#l1)}.hero-photo::after{animation:none}}
+
+/* "Always with you": the circles become felt patches sewn onto the page */
+.o6 .circles{aspect-ratio:1.1/1}
+.o6 .circle{border-radius:16px;aspect-ratio:auto;padding:0;box-shadow:0 14px 26px -16px rgba(23,48,46,.7),0 2px 0 rgba(0,0,0,.18)}
+.o6 .circle::before{content:"";position:absolute;inset:11px;border:3px dashed rgba(241,228,194,.78);border-radius:9px;pointer-events:none}
+.o6 .circle::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.05) 0 1px,transparent 1px 3px)}
+.o6 .c1{width:62%;aspect-ratio:1.12/1;padding:clamp(28px,3.4vw,52px) clamp(28px,3.4vw,52px) clamp(40px,4.6vw,70px);transform:rotate(-1.8deg)}
+.o6 .c2{width:56%;aspect-ratio:1.18/1;padding:clamp(28px,3.4vw,52px);transform:rotate(1.4deg)}
+@media (hover:hover) and (pointer:fine){.o6 .c1:hover{transform:translateY(-3px) rotate(-1.8deg)}.o6 .c2:hover{transform:translateY(-3px) rotate(1.4deg)}}
+@media (max-width:640px){
+  .o6 .circles{aspect-ratio:auto;display:grid;gap:14px;max-width:none}
+  .o6 .circle{position:relative;inset:auto;width:94%;aspect-ratio:auto;font-size:21px}
+  .o6 .c1{padding:34px 30px 36px}
+  .o6 .c2{padding:34px 30px;justify-self:end}
+}
+/* bigger patches */
+@media (min-width:861px){
+  .o6 .reason{grid-template-columns:1.3fr 1fr}
+  .o6 .circles{max-width:none;aspect-ratio:.95/1}
+  .o6 .circle{font-size:clamp(22px,2.1vw,34px);line-height:1.25}
+  .o6 .c1{width:74%;aspect-ratio:1.1/1}
+  .o6 .c2{width:62%;aspect-ratio:1.25/1}
+}
+@media (min-width:641px) and (max-width:860px){
+  .o6 .circles{aspect-ratio:.95/1}
+  .o6 .circle{font-size:clamp(20px,3vw,28px)}
+  .o6 .c1{width:78%}.o6 .c2{width:66%}
+}
+@media (min-width:861px){.o6 .circle{font-size:clamp(26px,2.7vw,42px)}}
+@media (min-width:641px) and (max-width:860px){.o6 .circle{font-size:clamp(26px,4vw,34px)}}
+/* carousel: photos are stitched on, tilted, and drift a little */
+.o6 .track{padding-block:30px 22px;gap:26px}
+.o6 .slide{position:relative;border-radius:6px;box-shadow:0 18px 30px -20px rgba(23,48,46,.75);rotate:var(--r,0deg);transition:rotate .45s var(--ease),scale .45s var(--ease),box-shadow .45s var(--ease);animation:drift 6s ease-in-out infinite alternate,wobble .9s steps(1) infinite;animation-delay:var(--d,0s),calc(var(--d,0s) * .31)}
+.o6 .slide:nth-child(1){--r:-1.8deg;--d:0s}
+.o6 .slide:nth-child(2){--r:1.4deg;--d:-2.3s}
+.o6 .slide:nth-child(3){--r:-1deg;--d:-4.1s}
+.o6 .slide:nth-child(4){--r:2deg;--d:-5.6s}
+.o6 .slide::after{content:"";position:absolute;inset:12px;border:3px dashed #EFE2BC;border-radius:4px;pointer-events:none;filter:drop-shadow(0 1px 0 rgba(0,0,0,.4))}
+.o6 .track.drag .slide{animation-play-state:paused}
+@keyframes drift{from{translate:-5px 5px}to{translate:5px -8px}}
+@keyframes wobble{0%{filter:url(#p1)}34%{filter:url(#p2)}67%{filter:url(#p3)}}
+@media (hover:hover) and (pointer:fine){.o6 .slide:hover{rotate:0deg;scale:1.02;box-shadow:0 26px 36px -22px rgba(23,48,46,.8)}}
+@media (prefers-reduced-motion:reduce){.o6 .slide{animation:none;filter:url(#p1)}}

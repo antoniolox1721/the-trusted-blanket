@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Trusted Blanket · five options</title>
+<link rel="icon" href="shared/img/logo.png">
+<style>
+@font-face{font-family:"Stitch";src:url(shared/fonts/stitch.woff2) format("woff2");font-display:block}
+@font-face{font-family:"Pixelify Sans";src:url(shared/fonts/pixelify.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}
+body{font:20px/1.5 "Pixelify Sans",monospace;background:#fff;color:#1D2927;padding:clamp(20px,4vw,72px);-webkit-font-smoothing:none}
+img{display:block}
+h1{font:400 clamp(44px,7vw,110px)/1 "Stitch",monospace;color:#1F4A48;margin:24px 0 12px}
+.sub{max-width:36em;margin-bottom:clamp(28px,4vw,56px)}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+a.card{display:grid;gap:14px;text-decoration:none;color:inherit;background:var(--bg);border-radius:18px;padding:14px 14px 20px;transition:transform .2s var(--ease)}
+a.card:active{transform:scale(.98)}
+a.card img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:top left;border-radius:10px;transition:transform .5s var(--ease)}
+.frame{overflow:hidden;border-radius:10px}
+@media (hover:hover){a.card:hover{transform:translateY(-3px)}a.card:hover img{transform:scale(1.03)}}
+a.card:focus-visible{outline:3px solid #205E5B;outline-offset:3px}
+h2{font:400 34px/1 "Stitch",monospace;color:var(--fg)}
+p.d{color:var(--fg);opacity:.85}
+.logo{height:84px;width:auto}
+</style>
+</head>
+<body>
+<img class="logo" src="shared/img/logo.png" alt="The Trusted Blanket" width="182" height="150">
+<h1>Five ways to wrap it</h1>
+<p class="sub">Same layout, same words, same stitched lettering. Each option changes the mood and the huge blanket at the end of the page.</p>
+<ul>
+  <li><a class="card" style="--bg:#E9F0EE;--fg:#1D2927" href="option-1/index.html"><div class="frame"><img src="shared/img/h1.jpg" alt="" width="720" height="450"></div><h2>1 Cloth</h2><p class="d">A real 3D blanket on a birch table. Ripple it, hug it, move the lamp, drag the patches, unroll it, unfold it.</p></a></li>
+  <li><a class="card" style="--bg:#F4EFE3;--fg:#1D2927" href="option-2/index.html"><div class="frame"><img src="shared/img/h2.jpg" alt="" width="720" height="450"></div><h2>2 Thread</h2><p class="d">One thread sews itself down the page. At the end the blanket is yours to embroider, cross-stitch by cross-stitch.</p></a></li>
+  <li><a class="card" style="--bg:#F6E9CF;--fg:#2A2A22" href="option-3/index.html"><div class="frame"><img src="shared/img/h3.jpg" alt="" width="720" height="450"></div><h2>3 Sunbeam</h2><p class="d">A slow patch of sunlight crosses the page. The blanket waits in a dark room until you move the lamp over it.</p></a></li>
+  <li><a class="card" style="--bg:#FBF1C9;--fg:#17302E" href="option-4/index.html"><div class="frame"><img src="shared/img/h4.jpg" alt="" width="720" height="450"></div><h2>4 Doodle</h2><p class="d">Thick ink lines and a hand-drawn wobble, like the logo. Drag the rolled blanket open to read what it says.</p></a></li>
+  <li><a class="card" style="--bg:#0E2726;--fg:#EADFC2" href="option-5/index.html"><div class="frame"><img src="shared/img/h5.jpg" alt="" width="720" height="450"></div><h2>5 Stitch Wall</h2><p class="d">A night-teal page. The blanket is a wall of real cross-stitches that ripple under your cursor.</p></a></li>
+  <li><a class="card" style="--bg:#F6F0E1;--fg:#17302E" href="option-6/index.html"><div class="frame"><img src="shared/img/h6.jpg" alt="" width="720" height="450"></div><h2>6 Needle &amp; Thread</h2><p class="d">What you liked, polished: a needle sews every heading and your sentence, a running stitch follows your scroll, the text breathes, and your own stitches look like real thread.</p></a></li>
+  <li><a class="card" style="--bg:#2B7A74;--fg:#F6F0E1" href="option-7/index.html"><div class="frame"><img src="shared/img/h7.jpg" alt="" width="720" height="450"></div><h2>7 Patchwork Line</h2><p class="d">Option 6, with a different carousel: linen-mounted patches with cross-stitched borders, hanging from a stitched thread on a felt band. Scroll or drag and they swing.</p></a></li>
+</ul>
+</body>
+</html>

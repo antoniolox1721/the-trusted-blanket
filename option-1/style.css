@@ -1,0 +1,18 @@
+/* Option 1 · Cloth: Homepage 3 as designed (white, teal, felt) + a three.js cloth on a birch table */
+:root{--f-body:"Pixelify Sans","Courier New",monospace;--body-size:20px}
+.studio{position:relative}
+.studio[data-mode="roll"],.studio[data-mode="fold"]{height:280vh}
+.studio-stick{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--teal-d)}
+#big{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.studio[data-mode="patch"] #big{touch-action:none}
+.modes{position:absolute;top:18px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(29,41,39,.86);max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none}
+.modes button{border:0;background:none;color:var(--cream);font-size:20px;padding:0 18px;min-height:44px;border-radius:999px;cursor:pointer;transition:background .16s var(--ease),color .16s var(--ease),transform .16s var(--ease)}
+.modes button:active{transform:scale(.96)}
+.modes button[aria-checked="true"]{background:var(--cream);color:var(--ink)}
+@media (hover:hover){.modes button:hover:not([aria-checked="true"]){background:rgba(220,199,162,.16)}}
+@media (min-width:861px){.studio .hint{top:84px}}
+@media (max-width:860px){
+  .modes{gap:0;padding:4px}
+  .modes button{padding:0 10px;font-size:20px}
+  .studio .hint{top:78px}
+}
