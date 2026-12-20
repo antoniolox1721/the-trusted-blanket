@@ -71,3 +71,8 @@ body.o6{background-image:repeating-linear-gradient(0deg,rgba(23,48,46,.035) 0 1p
 @media (max-width:640px){.o7 .track{gap:30px;padding-block:40px 44px}.o7 .slide{padding:11px}.o7 .slide::after{padding:6px}}
 .o7 .slide{overflow:visible}
 .o7 .slide:hover img{transform:none}
+/* the patches boil like the text */
+.o7 .slide{animation:wobble .9s steps(1) infinite}
+.o7 .slide:nth-child(2){animation-delay:-.3s}.o7 .slide:nth-child(3){animation-delay:-.6s}.o7 .slide:nth-child(4){animation-delay:-.15s}
+@keyframes wobble{0%{filter:url(#p1)}34%{filter:url(#p2)}67%{filter:url(#p3)}}
+@media (prefers-reduced-motion:reduce){.o7 .slide{animation:none;filter:url(#p1)}}
